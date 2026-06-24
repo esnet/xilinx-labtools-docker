@@ -134,7 +134,7 @@ ARG DISPENSE_BASE_URL="https://dispense.es.net/Linux/xilinx"
 ENV VIVADO_BASE_VERSION=2025.2
 ENV VIVADO_VERSION=${VIVADO_BASE_VERSION}
 # Xilinx installer tar file originally from: https://www.xilinx.com/support/download.html
-ARG VIVADO_LAB_INSTALLER="Vivado_Lab_Lin_${VIVADO_VERSION}_1114_2157.tar"
+ARG VIVADO_LAB_INSTALLER="Vivado_Lab_Lin_${VIVADO_VERSION}_1114_2157_1.tar"
 # Installer config file
 ARG VIVADO_INSTALLER_CONFIG="/vivado-installer/install_config_lab.${VIVADO_VERSION}.txt"
 
