@@ -34,10 +34,10 @@ at smartnic@es.net.
 Download the Xilinx Labtools Installer
 --------------------------------------
 
-* Open a web browser to this page: https://www.amd.com/en/support/downloads/adaptive-socs-and-fpgas/development-tools/2026-1.html
-* Under the `Vivado Lab Solutions - 2026.1 - Jun 23, 2026` section
-  * Download `Vivado 2026.1: Lab Edition - SFD (supports all OS)`
-  * Save the file as exactly: `Vivado_Lab_2026.1_0616_1700.tar`
+* Open a web browser to this page: https://www.amd.com/en/support/downloads/adaptive-socs-and-fpgas/development-tools/2026-2.html
+* Under the `Vivado Lab Solutions - 2026.2 - Nov 16, 2026` section
+  * Download `Vivado 2026.2: Lab Edition - SFD (supports all OS)`
+  * Save the file as exactly: `Vivado_Lab_2026.2_1109_1430.tar`
 * Move the file into the `vivado-installer` directory in this repo
 
 Verify that you have the downloaded files all in the right places
@@ -51,11 +51,11 @@ $ tree
 ├── entrypoint.sh
 ├── LICENSE.md
 ├── patches
-│   └── vivado-2026.1-postinstall.patch
+│   └── vivado-2026.2-postinstall.patch
 ├── README.md
 └── vivado-installer
-    ├── install_config_lab.2026.1.txt
-    └── Vivado_Lab_2026.1_0616_1700.tar                 <------- put the installer here
+    ├── install_config_lab.2026.2.txt
+    └── Vivado_Lab_2026.2_1109_1430.tar                 <------- put the installer here
 ```
 
 Building the xilinx-labtools container
