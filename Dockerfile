@@ -7,8 +7,8 @@ ENV DEBIAN_FRONTEND=noninteractive
 SHELL ["bash", "-c"]
 
 # Configure local ubuntu mirror as package source
-RUN \
-  sed -i -re 's|(http://)([^/]+.*)/|\1linux.mirrors.es.net/ubuntu|g' /etc/apt/sources.list.d/ubuntu.sources
+## RUN \
+##   sed -i -re 's|(http://)([^/]+.*)/|\1linux.mirrors.es.net/ubuntu|g' /etc/apt/sources.list.d/ubuntu.sources
 
 # Set our container localtime to UTC
 RUN \
