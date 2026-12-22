@@ -24,7 +24,7 @@ build:
     # Auth to external registry
     - docker login -u "$HUSER" -p "$HTOKEN" "$HSITE"
     # Build and push
-    - docker build --pull -t $PUBLISH_TAG$TAG_SUFFIX .
+    - docker build --no-cache --pull -t $PUBLISH_TAG$TAG_SUFFIX .
     - docker push $PUBLISH_TAG$TAG_SUFFIX
     # Capture the published tag for downstream CI jobs
     - |

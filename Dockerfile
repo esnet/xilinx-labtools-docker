@@ -7,8 +7,8 @@ ENV DEBIAN_FRONTEND=noninteractive
 SHELL ["bash", "-c"]
 
 # Configure local ubuntu mirror as package source
-RUN \
-  sed -i -re 's|(http://)([^/]+.*)/|\1linux.mirrors.es.net/ubuntu|g' /etc/apt/sources.list.d/ubuntu.sources
+## RUN \
+##   sed -i -re 's|(http://)([^/]+.*)/|\1linux.mirrors.es.net/ubuntu|g' /etc/apt/sources.list.d/ubuntu.sources
 
 # Set our container localtime to UTC
 RUN \
@@ -56,10 +56,10 @@ ARG DISPENSE_BASE_URL="https://dispense.es.net/Linux/xilinx"
 
 # Install the Xilinx Lab tools
 # ENV var to help users to find the version of vivado that has been installed in this container
-ENV VIVADO_BASE_VERSION=2025.2
+ENV VIVADO_BASE_VERSION=2026.2
 ENV VIVADO_VERSION=${VIVADO_BASE_VERSION}
 # Xilinx installer tar file originally from: https://www.xilinx.com/support/download.html
-ARG VIVADO_LAB_INSTALLER="Vivado_Lab_Lin_${VIVADO_VERSION}_1114_2157_1.tar"
+ARG VIVADO_LAB_INSTALLER="Vivado_Lab_${VIVADO_VERSION}_1109_1430.tar"
 # Installer config file
 ARG VIVADO_INSTALLER_CONFIG="/vivado-installer/install_config_lab.${VIVADO_VERSION}.txt"
 
